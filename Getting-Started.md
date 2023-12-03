@@ -1,3 +1,10 @@
+## Prerequsites
+To run the application, you'll need **.NET 6!** You can download it [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0). Find `.NET Runtime 6.0.25` and select needed architecture.
+
+Or you can download it here:
+
+Windows: [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-6.0.25-windows-x86-installer) / [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-6.0.25-windows-x64-installer) / [Winget](https://learn.microsoft.com/en-us/dotnet/core/install/windows?WT.mc_id=dotnet-35129-website&tabs=net80#install-with-windows-package-manager-winget)
+
 ## Downloading
 First of all, download application archive from [releases](https://github.com/craftersmine/LeagueBalancer/releases/latest) page.
 
