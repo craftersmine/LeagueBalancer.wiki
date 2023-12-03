@@ -11,4 +11,4 @@ To launch an application, run `craftersmine.LeagueBalancer.exe, you will be grea
 
 ![image](https://github.com/craftersmine/LeagueBalancer/assets/11241645/4af68813-e7dc-4c4d-8333-b3a009f20cfa)
 
-From there, you can do what you need, like [[balance players|BalancingPlayers]]
+From there, you can do what you need, like [[balance players|Balancing-Players]]
