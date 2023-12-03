@@ -8,7 +8,7 @@ Final folder should look like that:
 ![image](https://github.com/craftersmine/LeagueBalancer/assets/11241645/792399be-d3ce-43a2-89e3-09c1df0df0c4)
 
 ## Launching
-To launch an application, run `craftersmine.LeagueBalancer.exe, you will be greated with this window:
+To launch an application, run `craftersmine.LeagueBalancer.exe`, you will be greated with this window:
 
 ![image](https://github.com/craftersmine/LeagueBalancer/assets/11241645/4af68813-e7dc-4c4d-8333-b3a009f20cfa)
 
