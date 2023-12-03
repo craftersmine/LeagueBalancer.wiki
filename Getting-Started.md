@@ -1,4 +1,3 @@
-# Getting started
 First of all, download application archive from [releases](https://github.com/craftersmine/LeagueBalancer/releases/latest) page.
 
 This archive will contain a bunch of files. You need to extract all these files in any folder you want
